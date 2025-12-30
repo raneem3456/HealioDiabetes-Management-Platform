@@ -1,16 +1,47 @@
-# React + Vite
+# HealioDiabetes-Management-Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A multi-role healthcare ecosystem for diabetes patients, doctors, nutritionists, and coaches.
 
-Currently, two official plugins are available:
+🏥 Healio | Integrated Diabetes Management Ecosystem
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Healio هو منصة رعاية صحية متكاملة مصممة لتمكين مرضى السكري وتسهيل التعاون الرقمي مع فريق طبي متعدد التخصصات (أطباء، أخصائيي تغذية، ومدربين).
 
-## React Compiler
+## 👥 نظام إدارة الأدوار (Role-Based Access Control)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+يتميز النظام بتوزيع دقيق للصلاحيات لضمان كفاءة المتابعة الطبية:
 
-## Expanding the ESLint configuration
+### 1. المريض (Patient)
+- **المراقبة الذكية**: تسجيل قراءات السكر، الوجبات، جرعات الأنسولين، والنشاط البدني.
+- **أدوات حسابية**: حاسبة أنسولين متطورة تعتمد على الكربوهيدرات وعامل التصحيح.
+- **الدعم المباشر**: محادثة فورية مع الفريق الطبي ومنتدى مجتمعي لمشاركة الخبرات.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 2. الفريق الطبي والمهني (Healthcare Professionals)
+- **الطبيب**: إدارة الملفات السريرية، كتابة الوصفات الإلكترونية، وطلب الفحوصات.
+- **أخصائي التغذية**: بناء خطط غذائية مخصصة والوصول لقاعدة بيانات الأطعمة.
+- **المدرب الرياضي**: تصميم برامج تمارين مخصصة ومتابعة التقدم البدني للمرضى.
+
+## 🚀 الميزات التقنية الرئيسية (Key Features)
+
+- **لوحة تحكم تفاعلية (Interactive Dashboard)**: عرض متوسطات السكر والرسوم البيانية للاتجاهات الصحية.
+- **نظام التنبيهات الذكي**: إشعارات فورية للمهنيين عند تسجيل مرضى جدد أو وجود قراءات حرجة.
+- **محرك التقارير (Reporting Engine)**: تصدير سجلات الحالة الصحية كملفات PDF أو CSV للزيارات الطبية.
+- **إدارة الأدوية والمواعيد**: نظام تذكير ذكي لجرعات الأدوية ومواعيد الجلسات العلاجية.
+
+## 🏗 كيفية التشغيل (Installation)
+
+1. قم بعمل Clone للمستودع.
+2. نفذ أمر تثبيت المكتبات: `npm install`
+3. قم بتشغيل المشروع: `npm run dev`
+
+## التقنيات المستخدمة
+
+- **React 19** - مكتبة JavaScript لبناء واجهات المستخدم
+- **Vite** - أداة بناء سريعة وحديثة
+- **React Router** - إدارة التنقل بين الصفحات
+
+## Scripts المتاحة
+
+- `npm run dev` - تشغيل المشروع في وضع التطوير
+- `npm run build` - بناء المشروع للإنتاج
+- `npm run preview` - معاينة البناء النهائي
+- `npm run lint` - فحص الكود باستخدام ESLint
